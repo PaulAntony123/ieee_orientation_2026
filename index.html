@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IEEE Orientation — Keynote Stage Visual & Ambient Loop</title>
+  <meta name="description"
+    content="Cinematic dark ultraviolet stage visual and ambient loop for IEEE Orientation featuring monolithic typography, glowing neon script, laser stage grid, and fluid dynamics.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Caveat:wght@700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Montserrat:wght@800;900&family=Noto+Sans+SC:wght@500;700;900&family=Space+Grotesk:wght@500;600;700;800&family=Syne:wght@800;900&display=swap"
+    rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <link rel="stylesheet" href="style.css?v=7">
+</head>
+
+<body>
+
+  <!-- ROOT STAGE CONTAINER -->
+  <div class="stage-container" id="stage-container">
+
+    <!-- 1. FULLSCREEN WEBGL OBSIDIAN FLUID SIMULATION BACKGROUND -->
+    <div class="canvas-wrapper">
+      <canvas id="fluid-canvas"></canvas>
+    </div>
+
+    <!-- 2. VOLUMETRIC SPOTLIGHTS, LASER GRID & PARTICLES -->
+    <div class="volumetric-spotlight"></div>
+    <div class="laser-stage-grid"></div>
+    <canvas id="particles-canvas" class="particles-layer"></canvas>
+
+    <!-- 3. AMBIENT BACKGROUND 3D MARQUEE RIBBONS -->
+    <div class="ribbons-stage-wrap" aria-hidden="true">
+      <!-- Top Stream -->
+      <div class="ribbon-strip top-ribbon">
+        <div class="marquee-stream scroll-stream-left">
+          <span class="ribbon-unit"><span class="highlight">SUMMER 2026</span> <span class="dot-bullet"></span> IEEE
+            ORIENTATION <span class="dot-bullet"></span> INNOVATE <span class="dot-bullet"></span> DISCOVER <span
+              class="dot-bullet"></span> CONNECT <span class="dot-bullet"></span></span>
+          <span class="ribbon-unit"><span class="highlight">SUMMER 2026</span> <span class="dot-bullet"></span> IEEE
+            ORIENTATION <span class="dot-bullet"></span> INNOVATE <span class="dot-bullet"></span> DISCOVER <span
+              class="dot-bullet"></span> CONNECT <span class="dot-bullet"></span></span>
+          <span class="ribbon-unit"><span class="highlight">SUMMER 2026</span> <span class="dot-bullet"></span> IEEE
+            ORIENTATION <span class="dot-bullet"></span> INNOVATE <span class="dot-bullet"></span> DISCOVER <span
+              class="dot-bullet"></span> CONNECT <span class="dot-bullet"></span></span>
+          <span class="ribbon-unit"><span class="highlight">SUMMER 2026</span> <span class="dot-bullet"></span> IEEE
+            ORIENTATION <span class="dot-bullet"></span> INNOVATE <span class="dot-bullet"></span> DISCOVER <span
+              class="dot-bullet"></span> CONNECT <span class="dot-bullet"></span></span>
+        </div>
+      </div>
+
+      <!-- Bottom Stream -->
+      <div class="ribbon-strip bot-ribbon">
+        <div class="marquee-stream scroll-stream-right">
+          <span class="ribbon-unit"><span class="highlight">EMPOWERING FUTURE LEADERS</span> <span
+              class="dot-bullet"></span> 2026 <span class="dot-bullet"></span> ADVANCING TECHNOLOGY <span
+              class="dot-bullet"></span> IEEE STUDENT BRANCH <span class="dot-bullet"></span></span>
+          <span class="ribbon-unit"><span class="highlight">EMPOWERING FUTURE LEADERS</span> <span
+              class="dot-bullet"></span> 2026 <span class="dot-bullet"></span> ADVANCING TECHNOLOGY <span
+              class="dot-bullet"></span> IEEE STUDENT BRANCH <span class="dot-bullet"></span></span>
+          <span class="ribbon-unit"><span class="highlight">EMPOWERING FUTURE LEADERS</span> <span
+              class="dot-bullet"></span> 2026 <span class="dot-bullet"></span> ADVANCING TECHNOLOGY <span
+              class="dot-bullet"></span> IEEE STUDENT BRANCH <span class="dot-bullet"></span></span>
+          <span class="ribbon-unit"><span class="highlight">EMPOWERING FUTURE LEADERS</span> <span
+              class="dot-bullet"></span> 2026 <span class="dot-bullet"></span> ADVANCING TECHNOLOGY <span
+              class="dot-bullet"></span> IEEE STUDENT BRANCH <span class="dot-bullet"></span></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. FOREGROUND STAGE CONTENT -->
+    <main class="stage-content">
+
+      <!-- TOP HEADER (EMBLEM & MOTTO) -->
+      <header class="stage-header">
+        <div class="top-emblem-wrap">
+          <svg class="geometric-logo" viewBox="0 0 100 100" fill="none">
+            <polygon points="50,6 92,50 50,94 8,50" stroke="#FFFFFF" stroke-width="4" fill="rgba(197, 3, 55, 0.25)" />
+            <polygon points="50,18 80,50 50,82 20,50" stroke="#FB7185" stroke-width="3" fill="none" />
+            <line x1="50" y1="26" x2="50" y2="74" stroke="#FFFFFF" stroke-width="4" />
+            <polyline points="40,38 50,26 60,38" stroke="#FFFFFF" stroke-width="4" />
+          </svg>
+        </div>
+
+        <div class="header-club-title">
+          IEEE STUDENT BRANCH
+        </div>
+
+        <div class="header-sub-tagline">
+          真 实 对 话 · 共 同 成 长 · ADVANCING TECHNOLOGY
+        </div>
+      </header>
+
+      <!-- CENTER HERO MONOLITH TYPOGRAPHY -->
+      <section class="stage-center">
+        <div class="hero-monolith-box" id="hero-monolith">
+
+          <!-- Monolith Line 1 -->
+          <div class="monolith-title-top">IEEE</div>
+
+          <!-- Monolith Line 2 + Overlaid Glowing Neon Script -->
+          <div class="monolith-title-bottom">
+            ORIENTATION
+            <!-- Glowing Violet Neon Cursive Script -->
+            <span class="neon-script-overlay">2026</span>
+          </div>
+
+          <!-- Mid Tagline Divider -->
+          <div class="hero-mid-tagline">
+            <span>深 度 交 流</span>
+            <span class="sep">•</span>
+            <span>EXPAND HORIZONS</span>
+            <span class="sep">•</span>
+            <span>MUTUAL GROWTH</span>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Glossy Stage Floor Reflection Line -->
+      <div class="stage-reflective-floor"></div>
+
+      <!-- BOTTOM FOOTER (DATE / TIME / VENUE METADATA) -->
+      <footer class="stage-footer">
+        <div class="footer-cards-grid">
+
+          <!-- Date / Time -->
+          <div class="footer-date-col">
+            <span class="date-year-tag">2026</span>
+            <div class="date-main-digits">
+              <span>08/25</span>
+              <span class="date-day-pill">SATURDAY</span>
+            </div>
+            <div class="date-time-range">10:00 — 16:00 IST</div>
+          </div>
+
+          <!-- Venue / Location -->
+          <div class="footer-venue-col">
+            <div class="venue-city">
+              <i data-lucide="map-pin"></i>
+              <span>MAIN AUDITORIUM</span>
+            </div>
+            <div class="venue-sub-address">KNOWLEDGE TOWER · SMART CAMPUS COMPLEX</div>
+          </div>
+
+        </div>
+      </footer>
+
+    </main>
+
+    <!-- FLOATING DYNAMICS HOTBAR TRIGGER -->
+    <button class="hotbar-trigger" id="btn-hotbar-toggle" title="Toggle Speed & Dynamics Hotbar (O)">
+      <i data-lucide="sliders"></i>
+    </button>
+
+    <!-- COLLAPSIBLE STAGE HOTBAR SETTINGS (Press O or click to toggle) -->
+    <div class="stage-hotbar" id="stage-hotbar" aria-hidden="true">
+      <div class="hotbar-inner">
+
+        <div class="hotbar-header">
+          <div class="hotbar-title">
+            <i data-lucide="sliders"></i>
+            <span>BACKGROUND DYNAMICS</span>
+          </div>
+          <button class="hotbar-close-btn" id="btn-hotbar-close" title="Hide Settings (O / Esc)">
+            <i data-lucide="x"></i>
+          </button>
+        </div>
+
+        <div class="hotbar-controls">
+
+          <!-- Speed Slider & Multiplier -->
+          <div class="hotbar-control-group">
+            <div class="control-label-row">
+              <label for="speed-slider"><i data-lucide="zap"></i> SIMULATION SPEED</label>
+              <span class="control-value-badge" id="speed-badge">2.0x</span>
+            </div>
+            <input type="range" id="speed-slider" min="0.5" max="4.5" step="0.1" value="2.0" class="hotbar-range">
+          </div>
+
+          <!-- Speed Quick Presets -->
+          <div class="hotbar-preset-row">
+            <button class="preset-btn" data-speed="0.8">0.8x Calm</button>
+            <button class="preset-btn" data-speed="1.5">1.5x Normal</button>
+            <button class="preset-btn active" data-speed="2.0">2.0x Fast</button>
+            <button class="preset-btn" data-speed="3.5">3.5x Turbo</button>
+          </div>
+
+          <!-- Swirl Flow Intensity -->
+          <div class="hotbar-control-group">
+            <div class="control-label-row">
+              <label for="intensity-slider"><i data-lucide="wind"></i> SWIRL DENSITY</label>
+              <span class="control-value-badge" id="intensity-badge">High</span>
+            </div>
+            <input type="range" id="intensity-slider" min="1" max="3" step="1" value="2" class="hotbar-range">
+          </div>
+
+          <!-- Ribbon & Particles Speed Sync Toggle -->
+          <div class="hotbar-toggle-row">
+            <span><i data-lucide="sparkles"></i> SYNC RIBBONS & PARTICLES</span>
+            <label class="switch">
+              <input type="checkbox" id="sync-particles-toggle" checked>
+              <span class="slider-round"></span>
+            </label>
+          </div>
+
+        </div>
+
+        <div class="hotbar-footer-hint">
+          <span>Shortcut: Press <strong>O</strong> to hide/show</span>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- MINIMALIST FULLSCREEN TOGGLE BUTTON -->
+    <button class="fullscreen-trigger" id="btn-fullscreen" title="Toggle Stage Fullscreen (F)">
+      <i data-lucide="maximize"></i>
+    </button>
+
+  </div>
+
+  <!-- Scripts -->
+  <script src="fluidShader.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>
